@@ -1,0 +1,2 @@
+# No contar todos los txt que se encuentren en el repositorio, incluso si están en carpetas
+*.txt
